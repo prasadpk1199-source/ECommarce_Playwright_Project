@@ -29,5 +29,6 @@ test.describe('Shopping Cart Scenarios', () => {
 
     await expect(page.locator('.inventory_item_name')).toHaveText(productName);
     await expect(page.locator('.inventory_item_price')).toHaveText('$29.99');
+    await expect(page.getByRole('button', { name: 'Remove' })).toBeVisible();
   });
 });
